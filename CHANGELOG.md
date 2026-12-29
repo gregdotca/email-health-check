@@ -4,6 +4,10 @@ Date-grouped, newest first.
 
 ## Unreleased
 
+### Sending limits
+- The default sending limits are doubled: 10 reports an hour and 20 a day to any one address, and 100 a day in
+  total. The settings, `.env.example`, and the documentation show the new numbers.
+
 ### AI Code Rating
 - `ACR.md`: the rating now links to its page on aicoderating.com.
 

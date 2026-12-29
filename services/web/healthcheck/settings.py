@@ -25,9 +25,9 @@ DEFAULTS = {
     "RESULTS_KEPT_AFTER_VIEW_MINUTES": "5",  # then deleted this long after the page first shows it
     "LOOKUPS_PER_MINUTE": "10",  # web lookups per client IP
     "LOOKUPS_PER_HOUR": "60",
-    "MAIL_PER_RECIPIENT_PER_HOUR": "5",  # results emails to one address
-    "MAIL_PER_RECIPIENT_PER_DAY": "10",
-    "MAIL_PER_DAY": "50",  # results emails in total, from everyone: a hard daily ceiling
+    "MAIL_PER_RECIPIENT_PER_HOUR": "10",  # results emails to one address
+    "MAIL_PER_RECIPIENT_PER_DAY": "20",
+    "MAIL_PER_DAY": "100",  # results emails in total, from everyone: a hard daily ceiling
     "DOCS_ENABLED": "True",  # the documentation at /docs/ on the web page (True or False)
     # True: a site for anyone, whose home page and docs say how to send a test (the test address, poll time);
     # False: a private site, just the form, and the web pages never name the test address or poll time
