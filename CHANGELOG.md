@@ -31,6 +31,12 @@ Date-grouped, newest first.
 - `LICENSE`: the copyright line now includes a contact address.
 
 ### Dependency updates
+- dnspython 2.9.0 to 2.9.2, gunicorn 26.2.0 to 27.0.1, publicsuffixlist 1.1.2.20261023 to 1.1.2.20261122,
+  tzdata 2026.5 to 2026.6, and click 8.5.0 to 8.5.1 in `services/web/requirements.txt` (Dependabot pull
+  requests #8 and #9). dnspython 2.9.2 stops a crafted WKS record written as text from using too much memory
+  and CPU when it's read. gunicorn 27 rejects some malformed requests that browsers don't send, which its
+  release notes list as a breaking change. The image builds, the tests pass, and the web pages and live DNS
+  lookups work on it.
 - Python 3.14.8 to 3.15.2 in both stages of `services/web/Dockerfile` (Dependabot pull request #3 proposed
   3.15.0). 3.15.2 is a security release: it stops trusting the compromised eMudhra certificate authority keys
   for TLS connections, such as the ones to the mail servers, and includes the security fixes from 3.15.1. Every
