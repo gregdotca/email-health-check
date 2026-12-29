@@ -31,6 +31,9 @@ Date-grouped, newest first.
 - `LICENSE`: the copyright line now includes a contact address.
 
 ### Dependency updates
+- publicsuffixlist 1.1.2.20261122 to 1.1.2.20261220 in `services/web/requirements.txt` (Dependabot pull
+  request #10). The newer public suffix list keeps the DMARC check's organizational domains current, and the
+  tests pass.
 - dnspython 2.9.0 to 2.9.2, gunicorn 26.2.0 to 27.0.1, publicsuffixlist 1.1.2.20261023 to 1.1.2.20261122,
   tzdata 2026.5 to 2026.6, and click 8.5.0 to 8.5.1 in `services/web/requirements.txt` (Dependabot pull
   requests #8 and #9). dnspython 2.9.2 stops a crafted WKS record written as text from using too much memory
